@@ -34,7 +34,7 @@ sudo V4_INDEXER_ADMIN_PASSWORD='<CURRENT_ADMIN_PASSWORD>' ./wazuh-migrate.sh exp
 
 **Bukti:**
 
-![Hasil export data Wazuh 4.14.12](Images/export-4_14.png)
+![Hasil export data Wazuh 4.14.12](Images/export-4.14.png)
 
 ---
 
@@ -52,7 +52,7 @@ bash wazuh-install.sh -u
 
 **Bukti:**
 
-![Proses uninstall Wazuh 4.14.12](Images/uninstall-4_14.png)
+![Proses uninstall Wazuh 4.14.12](Images/uninstall-4.14.png)
 
 ---
 
@@ -92,7 +92,7 @@ cd /root
 
 **Bukti:**
 
-![Hasil import data ke Wazuh 5.0.0](Images/import-5_0.png)
+![Hasil import data ke Wazuh 5.0.0](Images/import-5.0.png)
 
 ---
 
