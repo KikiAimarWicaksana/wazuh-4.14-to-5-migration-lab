@@ -22,13 +22,13 @@ Dokumen ini merangkum hasil verifikasi pasca-migrasi dari **Wazuh 4.14.12 → Wa
 
 Setelah *import* selesai, *agent* `Web-Linux-PTWOW` (`10.20.56.30`, grup `linux-webserver`) terhubung ke Wazuh 5.0.0 dengan status **active**, tetapi masih menjalankan versi **`4.14.12`**.
 
-![Agent sebelum upgrade](./images/agent-before-upgrade.png)
+![Agent sebelum upgrade](/images/agent-before-upgrade.png)
 
 ### Sesudah *Upgrade Agent* ke `v5.0.0`
 
 Setelah `sudo ./wazuh-migrate.sh import --upgrade-agents` selesai (`1 of 1 agent(s) upgraded`), versi *agent* menjadi **`v5.0.0`** dengan status **active** dan *keep alive* tercatat pada 23 Desember 2026 pukul 11:13:21.
 
-![Agent sesudah upgrade ke v5.0.0](./images/agent-after-upgrade-v5.png)
+![Agent sesudah upgrade ke v5.0.0](/images/agent-after-upgrade-v5.png)
 
 ---
 
